@@ -568,9 +568,9 @@
     "@babel/helper-validator-identifier" "^8.0.6"
 
 "@builder.io/sdk-vue@^5.0.0":
-  version "5.4.9"
-  resolved "https://registry.yarnpkg.com/@builder.io/sdk-vue/-/sdk-vue-5.4.9.tgz#c165f8b4afa90f968ff1777d83cc6ffff2958ff3"
-  integrity sha512-elEtK1uC2fH+UGQdqVd7jRc0+TXTrgpWWPx2WgngXdHg2BfAjMFylKGMx/XTS0Hgrfr8jzuvJsMoer8y/qBPTA==
+  version "5.4.14"
+  resolved "https://registry.yarnpkg.com/@builder.io/sdk-vue/-/sdk-vue-5.4.14.tgz#ee66488b6e7aea2896273d672b05338159976c13"
+  integrity sha512-UpAcgBYl9w+U+Uc5lcoLN/9H4mDT5joVbYGIuxAZbsh1TWb5jEqtyq5eFJii6ToapfIU9tVb++sdUgQgxIRUPg==
   dependencies:
     isolated-vm "^6.0.0"
 
